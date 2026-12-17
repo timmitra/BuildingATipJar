@@ -18,7 +18,7 @@ struct ThanksView: View {
                 .font(.system(.title2, design: .rounded).bold())
                 .multilineTextAlignment(.center)
             
-            Text("Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.")
+            Text("Thank you for supporting us. Your generosity means a lot to us.")
                 .font(.system(.body, design: .rounded))
                 .multilineTextAlignment(.center)
                 .padding(.bottom, 16)
@@ -34,7 +34,7 @@ struct ThanksView: View {
             }
         }
         .padding(16)
-        .background(Color("card-background"), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .background(Color(.cardbackground), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
         .padding(.horizontal, 8)
     }
 }

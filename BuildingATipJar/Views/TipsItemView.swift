@@ -38,7 +38,7 @@ struct TipsItemView: View {
             .font(.callout.bold())
         }
         .padding(16)
-        .background(Color(UIColor.systemBackground),
+        .background(.background,
                     in: RoundedRectangle(cornerRadius: 10, style: .continuous))
     }
 }
